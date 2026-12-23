@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#fbf4e4">
+<title>会动的书</title>
+<link rel="icon" href="art/fish_up.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="ar" aria-hidden="true"></div>
+
+<main id="intro" class="sheet">
+  <div class="pair"><img src="art/pup_wave.webp" alt="小狗"><img src="art/fish_wave.webp" alt="小鱼"></div>
+  <h1>会动的书</h1>
+  <p id="lead">用摄像头对准书里的画面，<br>它就会动起来</p>
+  <button id="go" class="btn main" disabled><span id="goText">正在准备…</span><i id="bar"></i></button>
+  <button id="only" class="btn plain" hidden>不用摄像头，直接看视频</button>
+  <p id="note" class="note" role="status"></p>
+</main>
+
+<div id="hud" hidden>
+  <p id="hint" role="status"></p>
+  <div class="tools">
+    <button id="snd" class="btn small" aria-pressed="true">声音：开</button>
+    <button id="full" class="btn small">全屏看视频</button>
+  </div>
+</div>
+
+<div id="player" hidden>
+  <video id="movie" playsinline webkit-playsinline preload="auto"></video>
+  <div class="tools">
+    <button id="again" class="btn small">重新播放</button>
+    <button id="back" class="btn small">回到书里</button>
+  </div>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
